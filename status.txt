@@ -1,0 +1,49 @@
+00:33:34 disk use: free 82432MB; base/.git 950MB; slots .git 0MB (packs base 1, old 0=0MB private 0=0MB; loose 0=0MB); work 0MB; largest other: /home/runner/work/open-math-agents/open-math-agents/flaghold=69 /home/runner/work/open-math-agents/open-math-agents/writer-copy.nwfpnqm2=939 /home/runner/work/open-math-agents/open-math-agents/base=5373 
+00:43:37 disk use: free 32453MB; base/.git 974MB; slots .git 4421MB (packs base 1, old 0=0MB private 37=1425MB; loose 2097=814MB); work 5MB; largest other: /home/runner/work/open-math-agents/open-math-agents/writer-sparse=1838 /home/runner/work/open-math-agents/open-math-agents/backlog=5374 /home/runner/work/open-math-agents/open-math-agents/base=5400 
+00:53:37 disk use: free 32214MB; base/.git 1004MB; slots .git 4612MB (packs base 1, old 0=0MB private 45=1710MB; loose 2235=764MB); work 5MB; largest other: /home/runner/work/open-math-agents/open-math-agents/writer-sparse=1838 /home/runner/work/open-math-agents/open-math-agents/backlog=5374 /home/runner/work/open-math-agents/open-math-agents/base=5433 
+01:03:38 disk use: free 31497MB; base/.git 972MB; slots .git 4372MB (packs base 1, old 1=920MB private 48=1607MB; loose 1597=685MB); work 2MB; largest other: /home/runner/work/open-math-agents/open-math-agents/writer-sparse=1838 /home/runner/work/open-math-agents/open-math-agents/backlog=5374 /home/runner/work/open-math-agents/open-math-agents/base=5402 
+01:13:41 disk use: free 30811MB; base/.git 1002MB; slots .git 5865MB (packs base 1, old 1=920MB private 44=1282MB; loose 4213=1367MB); work 4MB; largest other: /home/runner/work/open-math-agents/open-math-agents/writer-sparse=1838 /home/runner/work/open-math-agents/open-math-agents/backlog=5374 /home/runner/work/open-math-agents/open-math-agents/base=5434 
+01:23:48 disk use: free 29469MB; base/.git 961MB; slots .git 7366MB (packs base 1, old 2=1851MB private 37=1541MB; loose 6047=1495MB); work 5MB; largest other: /home/runner/work/open-math-agents/open-math-agents/writer-sparse=1838 /home/runner/work/open-math-agents/open-math-agents/backlog=5374 /home/runner/work/open-math-agents/open-math-agents/base=5392 
+01:33:39 disk use: free 29057MB; base/.git 998MB; slots .git 7770MB (packs base 1, old 1=930MB private 46=1905MB; loose 5992=1528MB); work 3MB; largest other: /home/runner/work/open-math-agents/open-math-agents/writer-sparse=1838 /home/runner/work/open-math-agents/open-math-agents/backlog=5359 /home/runner/work/open-math-agents/open-math-agents/base=5431 
+01:43:54 disk use: free 30148MB; base/.git 973MB; slots .git 6620MB (packs base 1, old 2=1862MB private 55=1424MB; loose 4719=1361MB); work 5MB; largest other: /home/runner/work/open-math-agents/open-math-agents/writer-sparse=1838 /home/runner/work/open-math-agents/open-math-agents/base=5407 /home/runner/work/open-math-agents/open-math-agents/backlog=5431 
+01:53:56 disk use: free 30456MB; base/.git 998MB; slots .git 6276MB (packs base 1, old 2=1862MB private 52=1279MB; loose 4080=1231MB); work 4MB; largest other: /home/runner/work/open-math-agents/open-math-agents/writer-sparse=1838 /home/runner/work/open-math-agents/open-math-agents/backlog=5431 /home/runner/work/open-math-agents/open-math-agents/base=5435 
+01:53:24 writer receipts: recovery delayed
+01:53:33 writer head: use #269655 matched=no ms=3042
+dedicated writer credits: 0/0 acknowledged
+01:53:38 writer head: use #269659 matched=no ms=3044
+01:53:38 budget (App token, limit 15000): core 14312, graphql 9806, queue 4995, busy 45/45
+01:53:38 review disk: 30506 MB free, checkout budget 45
+01:53:38 budget pace: 12 calls/min, 39 min to reset, slots allowed 45
+01:53:49 writer head: use #269690 matched=no ms=3053
+01:53:53 budget (App token, limit 15000): core 14310, graphql 9806, queue 4995, busy 45/45
+01:53:53 review disk: 30456 MB free, checkout budget 45
+01:53:53 budget pace: 10 calls/min, 38 min to reset, slots allowed 45
+01:54:08 budget (App token, limit 15000): core 14308, graphql 9806, queue 4995, busy 45/45
+01:54:08 review disk: 30456 MB free, checkout budget 45
+01:54:08 budget pace: 9 calls/min, 38 min to reset, slots allowed 45
+01:54:11 writer head: use #269687 matched=no ms=3048
+01:54:23 budget (App token, limit 15000): core 14306, graphql 9806, queue 4995, busy 45/45
+01:54:23 review disk: 30456 MB free, checkout budget 45
+01:54:24 budget pace: 8 calls/min, 38 min to reset, slots allowed 45
+01:54:25 writer head: use #269699 matched=no ms=3039
+dedicated writer credits: 0/0 acknowledged
+01:54:30 writer head: use #269696 matched=no ms=3045
+01:54:39 budget (App token, limit 15000): core 14304, graphql 10000, queue 4996, busy 45/45
+01:54:39 review disk: 30473 MB free, checkout budget 45
+01:54:39 budget pace: 7 calls/min, 38 min to reset, slots allowed 45
+dedicated writer credits: 0/0 acknowledged
+01:54:54 budget (App token, limit 15000): core 14303, graphql 10000, queue 4996, busy 45/45
+01:54:54 review disk: 30455 MB free, checkout budget 45
+01:54:54 budget pace: 6 calls/min, 37 min to reset, slots allowed 45
+dedicated writer credits: 0/0 acknowledged
+01:55:08 budget (App token, limit 15000): core 14301, graphql 10000, queue 5001, busy 45/45
+01:55:08 review disk: 30436 MB free, checkout budget 45
+01:55:08 budget pace: 6 calls/min, 37 min to reset, slots allowed 45
+01:55:19 writer head: use #269695 matched=no ms=2363
+01:55:24 budget (App token, limit 15000): core 14298, graphql 9999, queue 5001, busy 45/45
+01:55:24 review disk: 30298 MB free, checkout budget 45
+01:55:24 budget pace: 7 calls/min, 37 min to reset, slots allowed 45
+dedicated writer credits: 0/0 acknowledged
+01:55:39 budget (App token, limit 15000): core 14295, graphql 9998, queue 4998, busy 45/45
+01:55:39 review disk: 30207 MB free, checkout budget 45
+01:55:39 budget pace: 8 calls/min, 37 min to reset, slots allowed 45
